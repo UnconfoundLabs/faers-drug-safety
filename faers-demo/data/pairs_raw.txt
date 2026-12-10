@@ -1,0 +1,809 @@
+# Transcribed from site/fda-signal-explorer/signals2.csv (Hannah's pull, Nov 10 2026). Format: event|reports|event_reports|ror|comp_reports|comp_ror|label
+# label: N=Not reviewed K=Known reaction on label A=Reporting artifact I=Illness being treated
+#Atorvastatin
+Fatigue|14624|779382|1.61|7297|0.99|N
+Drug Ineffective|13512|1319277|0.84|6163|1.09|N
+Nausea|13080|792262|1.4|6938|0.93|N
+Diarrhoea|11803|646144|1.56|6515|0.89|N
+Dyspnoea|11792|566640|1.79|5232|1.12|N
+Type 2 Diabetes Mellitus|11286|33700|43.39|573|10.18|A
+Pain|10554|614895|1.46|4719|1.11|N
+Headache|10432|627598|1.41|4978|1.04|N
+Dizziness|10348|499269|1.78|5243|0.98|N
+Myalgia|10090|170190|5.37|5228|0.96|K
+Asthenia|9263|376375|2.12|4353|1.06|N
+Arthralgia|8926|416217|1.84|4360|1.02|N
+Pain In Extremity|8455|294941|2.48|3649|1.16|N
+Fall|8238|333166|2.13|3683|1.11|N
+Death|7850|862365|0.75|2429|1.62|N
+Off Label Use|7492|876512|0.7|4084|0.91|N
+Malaise|7275|439016|1.4|3317|1.09|N
+Weight Decreased|7095|279433|2.18|3168|1.11|N
+Myocardial Infarction|6806|174620|3.41|2317|1.47|N
+Vomiting|6641|470631|1.18|3677|0.89|N
+Cough|6624|280722|2.02|2832|1.17|N
+Pneumonia|6366|324083|1.67|2522|1.26|N
+Pruritus|6108|384685|1.34|3404|0.89|N
+Drug Hypersensitivity|5975|193710|2.66|1239|2.43|N
+Muscle Spasms|5787|183693|2.72|2905|0.99|N
+Rash|5760|436361|1.1|3046|0.94|N
+Back Pain|5632|232554|2.07|2657|1.05|N
+Cerebrovascular Accident|5502|169572|2.8|1462|1.89|N
+Hypertension|5399|212039|2.18|2186|1.23|N
+Chest Pain|5367|185401|2.49|2210|1.21|N
+Insomnia|5215|266617|1.66|2481|1.04|N
+Anxiety|4894|284881|1.45|2237|1.09|N
+Constipation|4803|218308|1.87|2391|1.0|N
+Pyrexia|4782|346374|1.16|2204|1.08|N
+Decreased Appetite|4678|232497|1.71|2287|1.02|N
+Gait Disturbance|4548|191586|2.02|1993|1.13|N
+Blood Glucose Increased|4487|188607|2.03|2246|0.99|N
+Muscular Weakness|4409|113764|3.36|1923|1.14|N
+Blood Pressure Increased|4291|153043|2.4|1815|1.18|N
+Renal Failure|4271|132920|2.77|2337|0.91|N
+Depression|4179|227753|1.55|2018|1.03|N
+Hypotension|4141|200805|1.75|2115|0.97|N
+Weight Increased|4128|224165|1.56|1991|1.03|N
+Feeling Abnormal|4084|239866|1.43|1848|1.1|N
+Abdominal Pain Upper|3860|206096|1.58|2194|0.87|N
+Anaemia|3782|190917|1.68|1869|1.0|N
+Oedema Peripheral|3715|122014|2.61|1593|1.16|N
+Abdominal Pain|3697|232867|1.33|2382|0.77|N
+Condition Aggravated|3683|304361|1.01|1959|0.93|N
+Urinary Tract Infection|3625|170748|1.8|1724|1.04|N
+Atrial Fibrillation|3305|97482|2.92|1499|1.1|N
+Acute Kidney Injury|3303|153188|1.83|3265|0.5|N
+Nasopharyngitis|3263|184514|1.49|1361|1.19|N
+Abdominal Discomfort|3240|167910|1.63|1734|0.93|N
+Blood Cholesterol Increased|3221|46663|6.18|1173|1.37|I
+Cardiac Failure Congestive|3219|80406|3.47|1064|1.51|N
+Chronic Kidney Disease|3216|76058|3.67|2059|0.77|N
+Confusional State|3203|161777|1.67|1523|1.04|N
+Somnolence|3185|201551|1.33|1495|1.06|N
+Diabetes Mellitus|3182|76305|3.62|1068|1.48|N
+Drug Interaction|3135|158807|1.67|2646|0.58|N
+Peripheral Swelling|3108|154212|1.7|1265|1.22|N
+Product Dose Omission Issue|3090|294362|0.87|1593|0.96|N
+Hypoaesthesia|2995|149825|1.69|1229|1.21|N
+Dehydration|2977|133521|1.89|1522|0.97|N
+Flushing|2919|101758|2.45|1774|0.81|N
+Paraesthesia|2907|157485|1.56|1559|0.92|N
+Alopecia|2692|196582|1.15|1221|1.1|N
+Memory Impairment|2684|137529|1.65|1051|1.27|N
+Tremor|2684|166146|1.36|1431|0.93|N
+Cardiac Disorder|2643|93654|2.41|939|1.4|N
+Erythema|2606|205767|1.06|1252|1.03|N
+Vision Blurred|2546|137440|1.56|1227|1.03|N
+Haemoglobin Decreased|2480|102786|2.05|939|1.31|N
+Neuropathy Peripheral|2480|95213|2.22|852|1.45|N
+Dyspepsia|2464|98486|2.13|1166|1.05|N
+Gastrooesophageal Reflux Disease|2462|80580|2.61|1286|0.95|N
+Arthritis|2458|78741|2.67|817|1.5|N
+Joint Swelling|2395|120831|1.67|930|1.28|N
+Chest Discomfort|2370|102506|1.96|1116|1.05|N
+Palpitations|2338|117233|1.68|1076|1.08|N
+Hyperhidrosis|2296|128955|1.5|1226|0.93|N
+Hypersensitivity|2291|185817|1.03|1012|1.12|N
+Rhabdomyolysis|2278|41745|4.79|2301|0.49|K
+Contusion|2260|96368|1.99|1028|1.09|N
+Covid-19|2260|175622|1.08|1097|1.02|N
+Injection Site Pain|2241|307048|0.6|1403|0.79|N
+Syncope|2228|100159|1.88|1056|1.05|N
+Loss Of Consciousness|2220|128254|1.46|1095|1.01|N
+Sinusitis|2190|102590|1.8|1050|1.04|N
+Gastrointestinal Haemorrhage|2158|83660|2.19|1090|0.98|N
+Dysphagia|2107|95013|1.88|816|1.28|N
+Coronary Artery Disease|2092|30312|6.15|1110|0.93|I
+Heart Rate Increased|2064|99172|1.76|821|1.25|N
+Balance Disorder|2038|86524|2.0|886|1.14|N
+Chills|2002|117341|1.43|1024|0.97|N
+Influenza|1980|111633|1.49|800|1.23|N
+Amnesia|1977|65123|2.59|562|1.75|N
+Cataract|1923|59611|2.76|682|1.4|N
+Blood Creatine Phosphokinase Increased|1922|28817|5.93|1389|0.68|K
+#Metformin
+Nausea|30590|792262|1.92|14775|0.97|N
+Diarrhoea|28671|646144|2.23|9869|1.38|N
+Blood Glucose Increased|27707|188607|8.43|14148|0.91|N
+Drug Ineffective|23077|1319277|0.81|8045|1.36|N
+Fatigue|21814|779382|1.35|7883|1.31|N
+Vomiting|20005|470631|2.1|7767|1.21|N
+Lactic Acidosis|19900|32418|76.92|520|18.69|K
+Acute Kidney Injury|18756|153188|6.69|3599|2.5|N
+Weight Decreased|17654|279433|3.21|7590|1.09|N
+Dyspnoea|16952|566640|1.44|6672|1.2|N
+Dizziness|16102|499269|1.56|7358|1.02|N
+Off Label Use|16035|876512|0.86|5776|1.31|N
+Headache|15379|627598|1.17|6600|1.09|N
+Pain|14513|614895|1.12|4380|1.57|N
+Asthenia|13619|376375|1.76|5353|1.2|N
+Malaise|12995|439016|1.42|4748|1.29|N
+Decreased Appetite|12146|232497|2.59|5498|1.03|N
+Fall|11660|333166|1.7|4404|1.25|N
+Arthralgia|10904|416217|1.25|3545|1.45|N
+Death|9741|862365|0.52|5489|0.83|N
+Pain In Extremity|9424|294941|1.54|3082|1.44|N
+Pneumonia|9225|324083|1.36|3675|1.18|N
+Pruritus|9068|384685|1.12|3593|1.18|N
+Hypoglycaemia|9051|48552|10.8|3827|1.11|N
+Abdominal Pain|8879|232867|1.85|3373|1.24|N
+Rash|8788|436361|0.95|3736|1.1|N
+Cough|8720|280722|1.49|3127|1.31|N
+Hypotension|8429|200805|2.05|2873|1.38|N
+Constipation|8143|218308|1.81|4241|0.9|N
+Toxicity To Various Agents|7903|168799|2.29|606|6.19|N
+Injection Site Pain|7871|307048|1.22|2426|1.53|N
+Hypertension|7764|212039|1.77|2832|1.29|N
+Abdominal Pain Upper|7751|206096|1.82|3642|1.0|N
+Weight Increased|7686|224165|1.65|3964|0.91|N
+Drug Interaction|7511|158807|2.32|1745|2.03|N
+Pyrexia|7480|346374|1.02|2491|1.41|N
+Renal Failure|7387|132920|2.75|3191|1.08|N
+Condition Aggravated|7357|304361|1.15|2185|1.58|N
+Back Pain|7152|232554|1.48|2919|1.15|N
+Dehydration|7128|133521|2.63|3263|1.02|N
+Metabolic Acidosis|7013|32010|13.17|692|4.8|N
+Blood Glucose Decreased|6921|48068|7.89|4138|0.78|N
+Anxiety|6875|284881|1.15|2221|1.46|N
+Insomnia|6746|266617|1.2|2414|1.31|N
+Urinary Tract Infection|6527|170748|1.85|3543|0.86|N
+Abdominal Discomfort|6456|167910|1.86|2493|1.21|N
+Confusional State|6418|161777|1.92|1732|1.74|N
+Feeling Abnormal|6309|239866|1.25|2455|1.21|N
+Diabetes Mellitus|6284|76305|4.2|2278|1.29|N
+Anaemia|6177|190917|1.55|2664|1.09|N
+Depression|6167|227753|1.29|2089|1.39|N
+Chest Pain|6056|185401|1.57|2395|1.19|N
+Blood Pressure Increased|6029|153043|1.91|1948|1.45|N
+Somnolence|5818|201551|1.38|1780|1.54|N
+Gait Disturbance|5812|191586|1.45|1917|1.42|N
+Incorrect Dose Administered|5708|228500|1.19|1810|1.48|N
+Glycosylated Haemoglobin Increased|5707|25264|13.66|2642|1.01|I
+Product Dose Omission Issue|5693|294362|0.91|2962|0.9|N
+Myocardial Infarction|5682|174620|1.56|3172|0.84|N
+Peripheral Swelling|5460|154212|1.71|1926|1.33|N
+Muscle Spasms|5421|183693|1.41|1907|1.33|N
+Nasopharyngitis|5182|184514|1.34|1516|1.61|N
+Cerebrovascular Accident|5130|169572|1.45|2661|0.9|N
+Myalgia|5010|170190|1.41|1735|1.35|N
+Diabetic Ketoacidosis|4928|24045|12.05|3382|0.68|I
+Tremor|4831|166146|1.39|1920|1.18|N
+Alopecia|4775|196582|1.15|1466|1.53|N
+Hyperkalaemia|4728|35104|7.27|1023|2.17|N
+Chronic Kidney Disease|4711|76058|3.08|2379|0.93|N
+Drug Dose Omission|4598|165468|1.33|1454|1.48|N
+Hyperhidrosis|4580|128955|1.71|1702|1.26|N
+Oedema Peripheral|4511|122014|1.78|2597|0.81|N
+Inappropriate Schedule Of Product Administration|4393|180405|1.16|1226|1.68|N
+Hyperglycaemia|4384|36476|6.37|1361|1.51|N
+Dyspepsia|4343|98486|2.14|1945|1.05|N
+Overdose|4304|215946|0.94|736|2.75|N
+Covid-19|4287|175622|1.16|1456|1.38|N
+Pancreatitis|4203|52908|4.02|4381|0.44|N
+Paraesthesia|4182|157485|1.26|1152|1.7|N
+Muscular Weakness|4163|113764|1.76|1279|1.53|N
+Hypoaesthesia|4116|149825|1.31|1361|1.42|N
+Memory Impairment|4087|137529|1.42|1240|1.55|N
+Abdominal Distension|4062|104491|1.88|1858|1.02|N
+Product Use In Unapproved Indication|4034|248090|0.76|1270|1.49|N
+Atrial Fibrillation|4031|97482|2.0|1846|1.02|N
+Vision Blurred|3994|137440|1.39|1635|1.14|N
+Drug Hypersensitivity|3970|193710|0.97|1518|1.23|N
+Completed Suicide|3911|83415|2.29|451|4.08|N
+Diabetes Mellitus Inadequate Control|3896|17722|13.14|1795|1.02|I
+Loss Of Consciousness|3858|128254|1.44|1590|1.14|N
+Erythema|3852|205767|0.88|1268|1.42|N
+Product Use Issue|3807|188128|0.95|1438|1.24|N
+Renal Failure Acute|3800|42477|4.57|977|1.83|N
+Renal Impairment|3797|84100|2.2|1776|1.0|N
+Visual Impairment|3747|124047|1.44|1427|1.23|N
+General Physical Health Deterioration|3639|115814|1.5|1165|1.47|N
+Gastrooesophageal Reflux Disease|3604|80580|2.18|1697|0.99|N
+Syncope|3596|100159|1.73|1239|1.36|N
+Urticaria|3584|167695|1.01|1245|1.35|N
+Sepsis|3555|111646|1.53|1583|1.05|N
+#Warfarin
+International Normalised Ratio Increased|10400|28541|102.82|2160|14.32|K
+Dyspnoea|8547|566640|2.63|13189|1.84|N
+Drug Interaction|6393|158807|7.23|6624|2.74|N
+Fatigue|6262|779382|1.35|10470|1.68|N
+Nausea|6037|792262|1.28|8740|1.94|N
+Diarrhoea|5998|646144|1.57|9269|1.82|N
+Drug Ineffective|5238|1319277|0.64|8877|1.65|N
+Dizziness|5233|499269|1.78|9648|1.51|N
+Fall|4875|333166|2.51|11756|1.14|N
+Death|4786|862365|0.92|10695|1.24|N
+Headache|4767|627598|1.27|7741|1.72|N
+Asthenia|4422|376375|1.99|7382|1.67|N
+Pneumonia|4166|324083|2.19|6343|1.83|N
+Haemorrhage|4070|104649|6.86|12248|0.91|N
+Off Label Use|4031|876512|0.75|12182|0.91|N
+Anaemia|3997|190917|3.61|10486|1.05|N
+Pain|3799|614895|1.03|4969|2.13|N
+Vomiting|3720|470631|1.32|5446|1.9|N
+Malaise|3642|439016|1.39|5839|1.73|N
+Hypotension|3641|200805|3.1|5780|1.75|N
+Atrial Fibrillation|3552|97482|6.38|10413|0.94|N
+Gastrointestinal Haemorrhage|3273|83660|6.86|31051|0.27|N
+Pain In Extremity|2998|294941|1.71|4501|1.85|N
+Haemoglobin Decreased|2899|102786|4.87|5309|1.51|N
+Weight Decreased|2872|279433|1.73|3793|2.11|N
+Cough|2791|280722|1.67|4262|1.82|N
+Condition Aggravated|2644|304361|1.45|3269|2.25|N
+Acute Kidney Injury|2643|153188|2.93|8130|0.89|N
+Pyrexia|2567|346374|1.24|3862|1.84|N
+Oedema Peripheral|2564|122014|3.59|3798|1.87|N
+Rash|2451|436361|0.93|4282|1.58|N
+Arthralgia|2392|416217|0.95|5004|1.32|N
+Chest Pain|2378|185401|2.16|4113|1.6|N
+Contusion|2294|96368|4.07|4426|1.43|N
+Epistaxis|2262|74877|5.21|8680|0.71|N
+Decreased Appetite|2249|232497|1.62|3507|1.78|N
+Cerebrovascular Accident|2202|169572|2.19|12991|0.46|N
+Abdominal Pain|2176|232867|1.56|3328|1.81|N
+Renal Failure|2157|132920|2.75|2934|2.04|N
+Cardiac Failure Congestive|2077|80406|4.43|2510|2.29|N
+Pulmonary Embolism|2062|95127|3.7|8602|0.65|N
+Cardiac Failure|2051|80359|4.37|3834|1.48|N
+Back Pain|2022|232554|1.45|3550|1.57|N
+Confusional State|2020|161777|2.1|2745|2.04|N
+Constipation|2013|218308|1.54|3017|1.85|N
+Thrombosis|1958|80532|4.16|8465|0.63|N
+Deep Vein Thrombosis|1915|65047|5.06|7039|0.74|N
+Somnolence|1896|201551|1.57|1822|2.89|N
+Peripheral Swelling|1873|154212|2.04|3823|1.35|N
+Pruritus|1858|384685|0.8|4117|1.24|N
+Sepsis|1788|111646|2.71|2280|2.17|N
+Urinary Tract Infection|1773|170748|1.74|3017|1.62|N
+Dehydration|1705|133521|2.15|2680|1.76|N
+Insomnia|1670|266617|1.04|2732|1.69|N
+Weight Increased|1655|224165|1.23|2181|2.1|N
+Haematoma|1644|25935|11.29|3685|1.23|N
+Hypertension|1612|212039|1.27|3402|1.31|N
+Syncope|1612|100159|2.72|3088|1.44|N
+Feeling Abnormal|1599|239866|1.11|2493|1.77|N
+Haematuria|1598|34279|8.15|6804|0.64|N
+Anxiety|1573|284881|0.91|2391|1.82|N
+Cerebral Haemorrhage|1520|35837|7.38|5605|0.74|N
+Gait Disturbance|1515|191586|1.32|2424|1.73|N
+Abdominal Discomfort|1419|167910|1.41|2875|1.36|N
+Abdominal Pain Upper|1416|206096|1.14|3292|1.18|N
+Rectal Haemorrhage|1410|43005|5.64|7509|0.51|N
+Palpitations|1393|117233|1.99|2181|1.76|N
+International Normalised Ratio Decreased|1383|4052|86.33|97|39.59|A
+Fluid Retention|1380|50915|4.63|1093|3.5|N
+Chronic Kidney Disease|1347|76058|2.99|945|3.95|N
+Myocardial Infarction|1345|174620|1.28|3588|1.03|N
+Nasopharyngitis|1325|184514|1.19|1776|2.06|N
+Loss Of Consciousness|1311|128254|1.71|1980|1.83|N
+Myalgia|1291|170190|1.26|1916|1.86|N
+Haemorrhage Intracranial|1277|14967|15.52|3780|0.93|K
+International Normalised Ratio Abnormal|1266|3441|96.88|243|14.45|A
+Toxicity To Various Agents|1266|168799|1.25|1699|2.06|N
+Heart Rate Increased|1258|99172|2.13|2045|1.7|N
+Melaena|1256|22031|10.05|3744|0.92|N
+Depression|1232|227753|0.9|1564|2.18|N
+Abdominal Distension|1229|104491|1.97|1439|2.36|N
+Dyspnoea Exertional|1162|37703|5.28|1857|1.73|N
+Subdural Haematoma|1149|14329|14.49|3046|1.04|K
+Platelet Count Decreased|1147|106690|1.8|1580|2.0|N
+Muscle Spasms|1139|183693|1.03|1973|1.59|N
+Blood Creatinine Increased|1138|65357|2.94|1591|1.97|N
+Flushing|1129|101758|1.86|676|4.62|N
+Blood Pressure Increased|1126|153043|1.22|1953|1.59|N
+Haemoptysis|1125|27922|6.97|3359|0.92|N
+Respiratory Failure|1125|72998|2.59|2107|1.47|N
+Renal Impairment|1121|84100|2.24|2837|1.09|N
+Cardiac Arrest|1120|82643|2.28|1629|1.9|N
+Renal Failure Acute|1112|42477|4.46|1280|2.4|N
+Pleural Effusion|1111|60912|3.08|1681|1.82|N
+Muscular Weakness|1099|113764|1.61|2131|1.42|N
+Oxygen Saturation Decreased|1093|56254|3.29|1205|2.5|N
+Gastric Haemorrhage|1083|11518|17.24|1223|2.45|K
+Erythema|1074|205767|0.86|1632|1.81|N
+Oedema|1070|54288|3.33|1066|2.77|N
+Tremor|1060|166146|1.06|1526|1.92|N
+#Lisinopril
+Fatigue|20632|779382|1.85|51709|1.05|N
+Nausea|19222|792262|1.68|45107|1.13|N
+Drug Ineffective|18307|1319277|0.92|43178|1.12|N
+Diarrhoea|17981|646144|1.94|44188|1.07|N
+Dyspnoea|14416|566640|1.75|44246|0.85|N
+Pain|14134|614895|1.58|31374|1.19|N
+Dizziness|14085|499269|1.96|38687|0.95|N
+Headache|13514|627598|1.47|34731|1.02|N
+Vomiting|11454|470631|1.67|26671|1.13|N
+Off Label Use|11427|876512|0.87|33023|0.9|N
+Asthenia|11304|376375|2.08|29110|1.02|N
+Arthralgia|10021|416217|1.65|25202|1.04|N
+Acute Kidney Injury|9743|153188|4.59|19146|1.35|N
+Fall|9425|333166|1.95|28471|0.86|N
+Chronic Kidney Disease|9181|76058|9.29|9309|2.64|I
+Hypertension|9000|212039|2.98|24008|0.98|N
+Rash|8889|436361|1.38|20265|1.16|N
+Malaise|8701|439016|1.34|25196|0.9|N
+Death|8582|862365|0.65|26093|0.86|N
+Cough|8546|280722|2.1|21804|1.03|N
+Pruritus|8369|384685|1.48|20533|1.07|N
+Weight Decreased|8339|279433|2.06|21245|1.03|N
+Pain In Extremity|8099|294941|1.88|20188|1.05|N
+Renal Failure|7734|132920|4.15|13003|1.57|N
+Anxiety|7568|284881|1.82|15075|1.32|N
+Pneumonia|7469|324083|1.57|23564|0.83|N
+Decreased Appetite|7206|232497|2.13|17097|1.11|N
+Angioedema|6983|44283|12.6|3250|5.74|K
+Insomnia|6938|266617|1.78|15825|1.15|N
+Hypotension|6747|200805|2.32|23428|0.75|N
+Depression|6404|227753|1.93|11981|1.41|N
+Chest Pain|6256|185401|2.33|15868|1.04|N
+Back Pain|6133|232554|1.8|16208|0.99|N
+Myocardial Infarction|6040|174620|2.39|13911|1.14|N
+Constipation|5991|218308|1.88|16987|0.92|N
+Condition Aggravated|5921|304361|1.31|14673|1.06|N
+Blood Pressure Increased|5897|153043|2.67|20436|0.75|N
+Abdominal Pain Upper|5875|206096|1.95|12767|1.21|N
+Alopecia|5796|196582|2.02|10191|1.5|N
+Drug Hypersensitivity|5718|193710|2.02|9331|1.62|N
+Weight Increased|5717|224165|1.74|12719|1.18|N
+Pyrexia|5668|346374|1.1|17693|0.84|N
+Gait Disturbance|5601|191586|2.0|13294|1.11|N
+Muscle Spasms|5496|183693|2.05|12103|1.19|N
+Blood Glucose Increased|5450|188607|1.98|10197|1.41|N
+Abdominal Discomfort|5393|167910|2.21|10390|1.37|N
+Feeling Abnormal|5333|239866|1.51|13350|1.05|N
+Abdominal Pain|5317|232867|1.55|14426|0.97|N
+Peripheral Swelling|5086|154212|2.27|13837|0.96|N
+Confusional State|5071|161777|2.15|11480|1.16|N
+Cerebrovascular Accident|4971|169572|2.01|11791|1.11|N
+Dehydration|4962|133521|2.57|12331|1.06|N
+Hypoaesthesia|4801|149825|2.2|8751|1.45|N
+Nasopharyngitis|4591|184514|1.69|9904|1.22|N
+Anaemia|4583|190917|1.63|15393|0.78|N
+Cardiac Failure Congestive|4564|80406|4.01|8741|1.38|N
+Product Dose Omission Issue|4462|294362|1.01|10882|1.08|N
+Paraesthesia|4450|157485|1.93|8759|1.34|N
+Urinary Tract Infection|4391|170748|1.75|13207|0.87|N
+Hypersensitivity|4360|185817|1.59|7522|1.53|N
+Joint Swelling|4245|120831|2.42|9720|1.15|N
+Oedema Peripheral|4186|122014|2.36|14411|0.76|N
+Myalgia|4122|170190|1.64|11486|0.94|N
+Flushing|3965|101758|2.69|6975|1.5|N
+Somnolence|3945|201551|1.32|11576|0.89|N
+Memory Impairment|3935|137529|1.95|7867|1.32|N
+Drug Dose Omission|3856|165468|1.58|5895|1.73|N
+Contusion|3656|96368|2.62|7313|1.32|N
+Muscular Weakness|3654|113764|2.2|8815|1.09|N
+Gastrooesophageal Reflux Disease|3614|80580|3.12|8125|1.17|N
+Drug Interaction|3612|158807|1.54|15321|0.61|N
+Injection Site Pain|3608|307048|0.78|7224|1.31|N
+Urticaria|3596|167695|1.45|6316|1.5|N
+Sinusitis|3546|102590|2.37|6137|1.52|N
+Atrial Fibrillation|3531|97482|2.49|13609|0.68|N
+Dyspepsia|3515|98486|2.46|7122|1.3|N
+Tremor|3437|166146|1.4|9445|0.95|N
+Gastrointestinal Haemorrhage|3349|83660|2.77|7323|1.2|N
+Product Use In Unapproved Indication|3327|248090|0.89|8336|1.05|N
+Rheumatoid Arthritis|3311|113653|1.99|4800|1.82|N
+Product Use Issue|3293|188128|1.18|6699|1.29|N
+Vision Blurred|3290|137440|1.62|8210|1.05|N
+Swelling|3260|93685|2.39|5495|1.56|N
+Blood Cholesterol Increased|3138|46663|4.79|3802|2.18|I
+Completed Suicide|3131|83415|2.59|8524|0.96|N
+Psoriasis|3039|130738|1.57|4853|1.65|N
+Erythema|3014|205767|0.98|8869|0.89|N
+Hyperhidrosis|3009|128955|1.58|7883|1.0|N
+Loss Of Consciousness|3003|128254|1.59|8473|0.93|N
+Type 2 Diabetes Mellitus|2987|33700|6.46|2373|3.32|I
+Injury|2954|70362|2.91|2849|2.74|N
+Dry Mouth|2929|81218|2.48|6038|1.28|N
+Infection|2902|144883|1.35|6258|1.22|N
+Incorrect Dose Administered|2872|228500|0.84|6441|1.17|N
+End Stage Renal Disease|2838|18257|12.23|2940|2.55|I
+Product Quality Issue|2823|135959|1.4|4474|1.66|N
+Covid-19|2802|175622|1.07|9061|0.81|N
+Renal Failure Acute|2790|42477|4.67|4986|1.47|N
+Musculoskeletal Stiffness|2784|87694|2.17|4967|1.47|N
+Mobility Decreased|2691|71921|2.58|4177|1.7|N
+#Ciprofloxacin
+Drug Hypersensitivity|6301|193710|7.62|10255|1.32|N
+Pain|6222|614895|2.27|10041|1.33|N
+Fatigue|6154|779382|1.75|11307|1.16|N
+Nausea|5960|792262|1.66|11996|1.05|N
+Diarrhoea|5945|646144|2.05|11567|1.09|N
+Arthralgia|5655|416217|3.07|5938|2.08|N
+Drug Ineffective|5236|1319277|0.84|13237|0.83|N
+Dyspnoea|4847|566640|1.89|12228|0.83|N
+Acute Kidney Injury|4808|153188|7.24|5991|1.73|N
+Off Label Use|4721|876512|1.17|12296|0.8|N
+Chronic Kidney Disease|4565|76058|14.28|5141|1.92|N
+Vomiting|4525|470631|2.13|9095|1.06|N
+Pyrexia|4299|346374|2.77|7728|1.19|N
+Anxiety|4221|284881|3.32|6289|1.44|N
+Headache|4164|627598|1.45|9199|0.96|N
+Pain In Extremity|3905|294941|2.95|4504|1.87|N
+Pneumonia|3753|324083|2.57|7788|1.02|N
+Dizziness|3686|499269|1.61|7217|1.08|N
+Malaise|3583|439016|1.79|7380|1.03|N
+Asthenia|3556|376375|2.08|5730|1.33|N
+Renal Failure|3458|132920|5.89|4267|1.74|N
+Rash|3449|436361|1.73|10231|0.7|N
+Abdominal Pain|3247|232867|3.1|4777|1.45|N
+Drug Interaction|3209|158807|4.53|3873|1.78|N
+Neuropathy Peripheral|3163|95213|7.56|1507|4.56|N
+Urinary Tract Infection|3018|170748|3.94|3066|2.12|N
+Myalgia|2920|170190|3.82|2326|2.71|N
+Condition Aggravated|2882|304361|2.08|6582|0.92|N
+Depression|2788|227753|2.7|3962|1.5|N
+Paraesthesia|2724|157485|3.85|2471|2.37|N
+Weight Decreased|2575|279433|2.02|4852|1.13|N
+Insomnia|2555|266617|2.1|4207|1.29|N
+Pruritus|2411|384685|1.36|7730|0.65|N
+Cough|2391|280722|1.86|6562|0.77|N
+Back Pain|2341|232554|2.2|3422|1.46|N
+Tendonitis|2298|15499|38.12|304|16.36|K
+Hypoaesthesia|2250|149825|3.32|3202|1.5|N
+Gait Disturbance|2223|191586|2.55|2824|1.68|N
+Tendon Pain|2061|7576|81.66|132|33.73|K
+Anaemia|2015|190917|2.31|3367|1.27|N
+Death|2009|862365|0.49|4179|1.02|N
+Chest Pain|1928|185401|2.27|4158|0.98|N
+Muscular Weakness|1910|113764|3.71|1888|2.16|N
+Abdominal Pain Upper|1900|206096|2.01|4107|0.98|N
+Decreased Appetite|1895|232497|1.77|4209|0.95|N
+Constipation|1813|218308|1.81|2820|1.37|N
+Fall|1768|333166|1.14|3895|0.96|N
+Muscle Spasms|1749|183693|2.08|2765|1.34|N
+Confusional State|1701|161777|2.3|3250|1.11|N
+Feeling Abnormal|1661|239866|1.5|2445|1.45|N
+Hypertension|1628|212039|1.67|4107|0.84|N
+Hypersensitivity|1613|185817|1.89|4981|0.68|N
+Sepsis|1612|111646|3.17|1886|1.82|N
+Erythema|1610|205767|1.7|3767|0.9|N
+Hypotension|1603|200805|1.73|2898|1.17|N
+Tremor|1530|166146|2.0|2236|1.46|N
+Palpitations|1444|117233|2.69|1804|1.7|N
+Dehydration|1429|133521|2.33|2019|1.51|N
+End Stage Renal Disease|1427|18257|18.4|1503|2.02|N
+Urticaria|1426|167695|1.85|5272|0.57|N
+Neutropenia|1425|136107|2.28|1807|1.68|N
+Febrile Neutropenia|1414|66404|4.71|954|3.17|N
+Asthma|1408|113141|2.72|4341|0.68|N
+Wheezing|1397|59359|5.22|3858|0.76|N
+Infection|1390|144883|2.09|4296|0.68|N
+Thrombocytopenia|1376|111944|2.69|2015|1.45|N
+Oedema|1373|54288|5.62|1888|1.55|N
+Abdominal Discomfort|1364|167910|1.76|3689|0.78|N
+Tinnitus|1357|45989|6.58|1163|2.49|N
+Gastrooesophageal Reflux Disease|1335|80580|3.64|2355|1.2|N
+Oedema Peripheral|1330|122014|2.38|2859|0.98|N
+Tendon Rupture|1316|12363|25.82|166|16.99|K
+Burning Sensation|1306|70195|4.1|976|2.86|N
+Product Use In Unapproved Indication|1274|248090|1.11|4148|0.65|N
+Joint Swelling|1269|120831|2.29|2901|0.92|N
+Peripheral Swelling|1223|154212|1.72|3272|0.79|N
+Vision Blurred|1175|137440|1.86|1780|1.4|N
+Tendon Disorder|1165|6525|47.05|126|19.79|K
+Weight Increased|1142|224165|1.1|3308|0.73|N
+Emotional Distress|1110|121184|1.99|2204|1.07|N
+Chills|1101|117341|2.04|1842|1.27|N
+Toxicity To Various Agents|1092|168799|1.4|1254|1.85|N
+General Physical Health Deterioration|1083|115814|2.03|2828|0.81|N
+Hyperhidrosis|1082|128955|1.82|1645|1.4|N
+Renal Impairment|1078|84100|2.8|1276|1.8|N
+Visual Impairment|1034|124047|1.81|1720|1.28|N
+Dyspepsia|1019|98486|2.25|2253|0.96|N
+Alopecia|1018|196582|1.12|2672|0.8|N
+Injury|1018|70362|3.16|3170|0.68|N
+Tubulointerstitial Nephritis|1011|18761|12.3|1098|1.96|N
+Blood Pressure Increased|999|153043|1.41|1920|1.1|N
+Tachycardia|994|88935|2.43|1603|1.32|N
+Somnolence|988|201551|1.05|2071|1.01|N
+Musculoskeletal Stiffness|980|87694|2.43|2338|0.89|N
+Haemoglobin Decreased|962|102786|2.03|1441|1.42|N
+Renal Injury|960|29735|7.2|1201|1.7|N
+Hallucination|942|75439|2.72|1026|1.95|N
+Nasopharyngitis|936|184514|1.09|3850|0.51|N
+Drug Intolerance|926|96695|2.08|2631|0.74|N
+Memory Impairment|909|137529|1.43|1855|1.04|N
+#Clozapine
+Neutropenia|18974|136107|31.36|2742|27.78|N
+Hospitalisation|12567|153808|16.24|3996|11.88|N
+Death|12378|862365|2.56|10916|4.21|N
+Schizophrenia|4758|12165|110.41|3269|5.15|N
+White Blood Cell Count Increased|4538|38405|22.96|1280|12.59|N
+White Blood Cell Count Decreased|4532|108506|7.44|1943|8.27|N
+Neutrophil Count Increased|4203|10250|118.93|278|53.66|A
+Drug Ineffective|4036|1319277|0.49|23709|0.57|N
+Malaise|3900|439016|1.5|9820|1.38|N
+Off Label Use|3853|876512|0.72|27949|0.46|N
+Treatment Noncompliance|3399|54768|11.22|4662|2.54|N
+Pneumonia|3326|324083|1.74|7826|1.47|N
+Neutrophil Count Decreased|3216|40798|14.5|811|13.94|N
+Drug Interaction|3202|158807|3.47|15440|0.7|N
+Haemoglobin Decreased|3193|102786|5.42|1477|7.59|N
+Psychotic Disorder|3167|29563|20.34|6807|1.61|N
+Tachycardia|2879|88935|5.64|5968|1.67|N
+Fall|2767|333166|1.39|11463|0.82|N
+Leukopenia|2694|50070|9.59|1935|4.86|N
+Neutrophilia|2634|5695|145.39|121|76.31|N
+Pyrexia|2632|346374|1.27|8666|1.04|N
+Granulocytopenia|2616|5704|143.12|224|40.92|K
+Constipation|2454|218308|1.9|6080|1.39|N
+Sedation|2385|26216|16.86|5296|1.56|N
+Mental Impairment|2345|24264|18.02|1775|4.6|N
+Somnolence|2335|201551|1.96|16030|0.49|N
+Myocarditis|2283|11471|41.85|457|17.45|N
+Vomiting|2088|470631|0.73|12666|0.56|N
+Agranulocytosis|2086|18605|21.23|657|11.07|N
+Confusional State|2003|161777|2.09|11411|0.6|N
+Overdose|1947|215946|1.51|10762|0.62|N
+Toxicity To Various Agents|1892|168799|1.89|16120|0.39|N
+Salivary Hypersecretion|1867|10014|38.47|1301|4.99|N
+Anaemia|1843|190917|1.62|3286|1.94|N
+Thrombocytopenia|1826|111944|2.77|2650|2.39|N
+Weight Increased|1814|224165|1.36|22024|0.27|N
+Leukocytosis|1800|18115|18.51|792|7.9|N
+Therapy Interrupted|1799|71538|4.32|594|10.53|N
+C-Reactive Protein Increased|1794|36421|8.68|1565|3.98|N
+Dyspnoea|1709|566640|0.49|10105|0.57|N
+Antipsychotic Drug Level Increased|1641|2820|233.33|404|14.12|A
+Platelet Count Decreased|1637|106690|2.6|1597|3.55|N
+Urinary Tract Infection|1628|170748|1.6|3794|1.48|N
+Hypotension|1627|200805|1.36|7870|0.71|N
+Covid-19|1618|175622|1.55|1499|3.74|N
+Condition Aggravated|1545|304361|0.84|11054|0.47|N
+Differential White Blood Cell Count Abnormal|1522|1694|1482.04|12|440.78|A
+Dizziness|1521|499269|0.5|12625|0.41|N
+Fatigue|1520|779382|0.32|17041|0.3|N
+Suicide Attempt|1483|60694|4.18|10578|0.48|N
+Lower Respiratory Tract Infection|1480|45524|5.61|1975|2.59|N
+Electrocardiogram Qt Prolonged|1473|36008|7.13|5246|0.96|N
+Mental Disorder|1435|43562|5.69|4114|1.2|N
+Agitation|1366|73517|3.16|8902|0.52|N
+Hallucination|1358|75439|3.06|7309|0.63|N
+Dyskinesia|1340|40683|5.69|5110|0.9|N
+Neuroleptic Malignant Syndrome|1335|11872|21.18|6271|0.73|N
+Hallucination, Auditory|1333|15905|15.29|3857|1.19|N
+Diarrhoea|1322|646144|0.33|9963|0.45|N
+Nausea|1322|792262|0.27|15636|0.28|N
+Anxiety|1296|284881|0.75|15455|0.28|N
+Infection|1289|144883|1.49|3244|1.37|N
+General Physical Health Deterioration|1280|115814|1.86|5518|0.79|N
+Product Dose Omission Issue|1262|294362|0.71|4201|1.03|N
+Aggression|1258|50099|4.29|6898|0.62|N
+Sepsis|1246|111646|1.88|1981|2.17|N
+Haematocrit Decreased|1179|19850|10.54|537|7.6|N
+Red Blood Cell Count Decreased|1172|28619|7.12|541|7.5|N
+Seizure|1144|115623|1.66|4975|0.79|N
+Tremor|1131|166146|1.14|10815|0.35|N
+Eosinophil Count Decreased|1126|2384|149.43|26|150.02|A
+Chest Pain|1118|185401|1.0|5204|0.74|N
+Suicidal Ideation|1100|91640|2.02|10383|0.36|N
+Delirium|1098|34741|5.44|4579|0.82|N
+Delusion|1090|15550|12.57|3417|1.1|N
+Loss Of Consciousness|1085|128254|1.42|6098|0.61|N
+Myocardial Infarction|1064|174620|1.01|2386|1.54|N
+Blood Glucose Increased|1060|188607|0.93|3347|1.09|N
+Drug Level Increased|1058|16569|11.37|1112|3.29|N
+Blood Creatine Phosphokinase Increased|1056|28817|6.34|2793|1.3|N
+Asthenia|1043|376375|0.46|8729|0.41|N
+Pneumonia Aspiration|1035|25008|7.19|2210|1.61|N
+Troponin Increased|1033|7622|26.15|302|11.83|N
+Weight Decreased|1008|279433|0.6|7445|0.46|N
+Diabetes Mellitus|1007|76305|2.22|12409|0.27|N
+Platelet Count Increased|994|13051|13.74|244|14.09|N
+Eosinophilia|971|17541|9.76|455|7.38|N
+Hypertension|949|212039|0.74|8135|0.4|N
+Product Use In Unapproved Indication|942|248090|0.63|10914|0.29|N
+Abdominal Pain|933|232867|0.66|4926|0.65|N
+Therapy Cessation|920|51386|3.03|1252|2.53|N
+Dystonia|897|19416|8.06|3214|0.96|N
+Sinus Tachycardia|897|14214|11.22|1471|2.1|N
+Cardiac Arrest|876|82643|1.78|3701|0.81|N
+Lymphocyte Count Decreased|869|17694|8.6|290|10.35|N
+Chronic Obstructive Pulmonary Disease|855|52234|2.77|1298|2.27|N
+Heart Rate Increased|846|99172|1.43|2643|1.1|N
+Abnormal Behaviour|843|39660|3.61|4503|0.64|N
+Gait Disturbance|840|191586|0.73|6623|0.43|N
+Orthostatic Hypotension|840|17431|8.43|1075|2.69|N
+#Amoxicillin
+Chronic Kidney Disease|4688|76058|17.88|5018|2.66|N
+Diarrhoea|4673|646144|1.93|12839|1.0|N
+Acute Kidney Injury|4361|153188|7.91|6438|1.91|N
+Nausea|4115|792262|1.36|13841|0.81|N
+Dyspnoea|4089|566640|1.92|12986|0.86|N
+Drug Hypersensitivity|3982|193710|5.63|12574|0.86|N
+Rash|3955|436361|2.42|9725|1.12|N
+Pain|3863|614895|1.66|12400|0.85|N
+Fatigue|3652|779382|1.22|13809|0.71|N
+Drug Ineffective|3409|1319277|0.65|15064|0.6|N
+Off Label Use|3237|876512|0.95|13780|0.63|N
+Vomiting|3203|470631|1.8|10417|0.84|N
+Pruritus|3172|384685|2.19|6969|1.26|N
+Headache|3161|627598|1.32|10202|0.84|N
+Renal Failure|3120|132920|6.39|4605|1.89|N
+Pyrexia|3005|346374|2.3|9022|0.91|N
+Malaise|2792|439016|1.67|8171|0.94|N
+Anxiety|2484|284881|2.3|8026|0.85|N
+Dizziness|2459|499269|1.28|8444|0.79|N
+Pneumonia|2402|324083|1.95|9139|0.71|N
+Urticaria|2252|167695|3.58|4446|1.4|N
+Asthenia|2079|376375|1.44|7207|0.79|N
+Cough|2012|280722|1.88|6941|0.79|N
+Abdominal Pain|1959|232867|2.21|6065|0.88|N
+Erythema|1956|205767|2.51|3421|1.58|N
+Arthralgia|1885|416217|1.18|9708|0.52|N
+Hypersensitivity|1882|185817|2.67|4712|1.1|N
+Weight Decreased|1753|279433|1.64|5674|0.85|N
+Condition Aggravated|1664|304361|1.42|7800|0.58|N
+Drug Interaction|1552|158807|2.57|5530|0.77|N
+Pain In Extremity|1532|294941|1.35|6877|0.6|N
+Depression|1523|227753|1.75|5227|0.8|N
+Insomnia|1516|266617|1.48|5246|0.79|N
+Back Pain|1478|232554|1.66|4285|0.95|N
+Sinusitis|1448|102590|3.73|3940|1.01|N
+Death|1410|862365|0.41|4778|0.81|N
+Fall|1408|333166|1.09|4255|0.91|N
+End Stage Renal Disease|1398|18257|21.7|1532|2.53|N
+Anaemia|1354|190917|1.85|4028|0.92|N
+Abdominal Pain Upper|1308|206096|1.65|4699|0.76|N
+Urinary Tract Infection|1288|170748|1.97|4796|0.73|N
+Constipation|1282|218308|1.53|3351|1.05|N
+Decreased Appetite|1273|232497|1.42|4831|0.72|N
+Gastrooesophageal Reflux Disease|1249|80580|4.1|2441|1.41|N
+Emotional Distress|1225|121184|2.65|2089|1.62|N
+Hypotension|1218|200805|1.58|3283|1.02|N
+Anaphylactic Reaction|1186|55306|5.71|1174|2.8|N
+Chest Pain|1183|185401|1.66|4903|0.66|N
+Hypertension|1180|212039|1.45|4555|0.71|N
+Gait Disturbance|1103|191586|1.5|3944|0.76|N
+Infection|1097|144883|1.98|4589|0.65|N
+Angioedema|1076|44283|6.48|731|4.08|N
+Nasopharyngitis|1069|184514|1.51|3717|0.79|N
+Swelling Face|1041|65179|4.22|1518|1.89|N
+Myalgia|1025|170190|1.57|4221|0.66|N
+Drug Reaction With Eosinophilia And Systemic Symptoms|1009|25757|10.61|1252|2.23|K
+Oedema Peripheral|1009|122014|2.16|3180|0.87|N
+Confusional State|1002|161777|1.61|3949|0.69|N
+Rash Maculo-Papular|985|22269|12.05|929|2.94|K
+Product Dose Omission Issue|969|294362|0.85|2944|0.9|N
+Abdominal Discomfort|947|167910|1.47|4106|0.63|N
+Feeling Abnormal|940|239866|1.01|3166|0.81|N
+Product Use In Unapproved Indication|931|248090|0.97|4491|0.56|N
+Paraesthesia|911|157485|1.5|4284|0.58|N
+Peripheral Swelling|906|154212|1.53|3589|0.69|N
+Renal Injury|906|29735|8.17|1255|1.99|N
+Tremor|905|166146|1.41|2861|0.87|N
+Weight Increased|888|224165|1.02|3562|0.68|N
+Somnolence|887|201551|1.14|2172|1.12|N
+Asthma|870|113141|2.01|4879|0.48|N
+Dehydration|858|133521|1.67|2590|0.91|N
+Wheezing|852|59359|3.78|4403|0.53|N
+Oropharyngeal Pain|847|92665|2.39|1983|1.17|N
+Muscle Spasms|846|183693|1.19|3668|0.63|N
+Anaphylactic Shock|835|25809|8.69|347|6.67|K
+Injury|822|70362|3.06|3366|0.67|N
+Tubulointerstitial Nephritis|809|18761|11.71|1300|1.72|K
+Pulmonary Embolism|794|95127|2.18|2268|0.96|N
+Maternal Exposure During Pregnancy|793|89222|2.32|2187|1.0|N
+Dyspepsia|790|98486|2.09|2482|0.87|N
+Hypoaesthesia|790|149825|1.37|4662|0.46|N
+Dysphagia|773|95013|2.12|1752|1.21|N
+Covid-19|772|175622|1.14|2608|0.81|N
+Chest Discomfort|766|102506|1.95|2338|0.9|N
+Neutropenia|766|136107|1.46|2466|0.85|N
+Sepsis|766|111646|1.79|2732|0.77|N
+Bronchitis|752|74095|2.65|2605|0.79|N
+Blood Pressure Increased|744|153043|1.26|2175|0.94|N
+Anhedonia|717|26305|7.27|1002|1.97|N
+Chills|714|117341|1.58|2229|0.88|N
+Palpitations|712|117233|1.58|2536|0.77|N
+Thrombocytopenia|701|111944|1.63|2690|0.71|N
+Lower Respiratory Tract Infection|698|45524|4.03|2010|0.95|N
+Renal Impairment|698|84100|2.16|1656|1.16|N
+Influenza|697|111633|1.62|1900|1.01|N
+Productive Cough|694|47786|3.82|1992|0.96|N
+Haemoglobin Decreased|690|102786|1.75|1713|1.11|N
+General Physical Health Deterioration|686|115814|1.54|3225|0.58|N
+Rash Pruritic|682|54252|3.3|1226|1.53|N
+Joint Swelling|681|120831|1.46|3489|0.53|N
+#Isotretinoin
+Depression|5849|227753|12.4|2674|13.47|N
+Inflammatory Bowel Disease|5253|9795|542.64|40|805.95|A
+Colitis Ulcerative|3809|44743|42.22|482|46.91|N
+Dry Skin|2464|133615|8.25|46398|0.26|N
+Suicidal Ideation|2160|91640|10.55|584|21.19|N
+Pregnancy|2082|20044|50.75|571|20.86|N
+Irritable Bowel Syndrome|2015|21463|45.3|1786|6.42|N
+Headache|2013|627598|1.37|5604|2.01|N
+Arthralgia|1989|416217|2.06|4431|2.53|N
+Anxiety|1940|284881|2.96|3206|3.42|N
+Unintended Pregnancy|1936|10459|99.2|13|850.97|A
+Product Dose Omission Issue|1794|294362|2.63|1484|6.85|N
+Exposure During Pregnancy|1774|62215|12.74|1359|7.4|N
+Adverse Drug Reaction|1631|89906|7.99|1028|8.98|N
+Lip Dry|1599|9092|92.55|1297|6.96|K
+Blood Triglycerides Increased|1466|17687|39.07|75|110.59|N
+Abortion Induced|1442|9428|78.06|38|214.61|N
+Mood Altered|1322|27301|21.93|113|65.98|N
+Drug Ineffective|1272|1319277|0.39|61653|0.09|N
+Gastrointestinal Injury|1261|2691|379.92|110|64.58|N
+Drug Exposure During Pregnancy|1216|34049|15.92|81|84.5|N
+Treatment Noncompliance|1147|54768|9.17|365|17.64|N
+Crohn'S Disease|1141|6867|85.62|20|320.68|N
+Epistaxis|997|74877|5.76|472|11.82|N
+No Adverse Effect|988|1808|516.23|1|5536.69|A
+Acne|954|75897|5.43|40120|0.11|N
+Back Pain|947|232554|1.73|1474|3.58|N
+Abdominal Pain|927|232867|1.69|2184|2.36|N
+Nausea|890|792262|0.46|7087|0.68|N
+Intestinal Obstruction|880|37730|10.19|145|33.92|N
+Fatigue|877|779382|0.46|6510|0.74|N
+Myalgia|855|170190|2.14|1112|4.28|N
+Rectal Haemorrhage|836|43005|8.45|437|10.67|N
+Injury|812|70362|4.97|2350|1.91|N
+Blood Cholesterol Increased|787|46663|7.3|1856|2.35|N
+Colitis|738|37947|8.44|185|22.23|N
+Rash|733|436361|0.7|21669|0.17|N
+Therapy Cessation|729|51386|6.12|413|9.82|N
+Emotional Distress|722|121184|2.54|932|4.3|N
+Dry Eye|719|49966|6.21|511|7.83|N
+Intestinal Haemorrhage|707|5654|60.87|15|262.61|N
+Abortion Spontaneous|699|40110|7.54|303|12.84|N
+Maternal Exposure During Pregnancy|699|89222|3.35|1978|1.95|N
+Pain|647|614895|0.44|6092|0.58|N
+Alopecia|617|196582|1.33|2691|1.26|N
+Mood Swings|616|31908|8.36|157|21.81|N
+Off Label Use|579|876512|0.27|7654|0.41|N
+Diarrhoea|567|646144|0.36|5591|0.55|N
+Stress|537|72155|3.17|417|7.14|N
+Suicide Attempt|537|60694|3.78|219|13.61|N
+Gastrointestinal Disorder|532|89674|2.52|1926|1.52|N
+Adverse Event|525|92247|2.42|979|2.97|N
+Product Administration Interrupted|513|7857|29.63|167|17.04|N
+Chapped Lips|508|4344|56.18|105|26.84|N
+Cheilitis|499|5419|43.02|63|43.94|N
+Vision Blurred|498|137440|1.53|837|3.29|N
+Product Use Issue|495|188128|1.11|3811|0.71|N
+Depressed Mood|484|52919|3.9|371|7.23|N
+Hepatic Enzyme Increased|476|68239|2.97|2415|1.08|N
+Dizziness|468|499269|0.39|4266|0.6|N
+Anaemia|459|190917|1.01|1602|1.58|N
+Insomnia|450|266617|0.71|2754|0.9|N
+Mental Disorder|446|43562|4.37|199|12.41|N
+Vomiting|440|470631|0.39|5182|0.46|N
+Condition Aggravated|438|304361|0.6|9450|0.25|N
+Haemorrhoids|423|19526|9.37|138|16.97|N
+No Adverse Event|393|181365|0.91|397|5.47|N
+Malaise|374|439016|0.35|4152|0.49|N
+Anal Fissure|366|5368|30.95|31|65.33|N
+Weight Decreased|362|279433|0.54|2241|0.89|N
+Large Intestine Polyp|359|6934|23.09|33|60.18|N
+Xerosis|353|1237|168.9|28|69.74|K
+Pyrexia|346|346374|0.42|3689|0.51|N
+Aspartate Aminotransferase Increased|338|53174|2.7|398|4.69|N
+Drug Intolerance|335|96695|1.46|3144|0.58|N
+Alanine Aminotransferase Increased|334|61459|2.3|482|3.83|N
+Arthritis|328|78741|1.76|1266|1.43|N
+Anal Fistula|322|5341|27.11|20|89.01|N
+Irritability|322|60194|2.27|231|7.7|N
+Product Quality Issue|317|135959|0.98|857|2.04|N
+Anger|307|33851|3.86|86|19.72|N
+Erythema|306|205767|0.62|40284|0.04|N
+Panic Attack|303|36483|3.53|268|6.24|N
+Abdominal Pain Upper|299|206096|0.61|2740|0.6|N
+Haematochezia|296|55246|2.27|300|5.45|N
+Small Intestinal Obstruction|295|12327|10.35|93|17.52|N
+Pruritus|293|384685|0.32|15680|0.1|N
+Migraine|289|95557|1.28|1629|0.97|N
+Chest Pain|287|185401|0.65|2210|0.71|N
+Dyspnoea|283|566640|0.21|5386|0.28|N
+Aggression|281|50099|2.38|124|12.51|N
+Abdominal Discomfort|280|167910|0.7|3188|0.48|N
+Feeling Abnormal|275|239866|0.48|1182|1.28|N
+Completed Suicide|265|83415|1.34|196|7.46|N
+Death|261|862365|0.12|1953|0.73|N
+Visual Impairment|258|124047|0.87|1339|1.06|N
+Laboratory Test Abnormal|246|29541|3.54|302|4.49|N
+Therapy Interrupted|246|71538|1.45|270|5.02|N
+Product Use In Unapproved Indication|244|248090|0.41|7087|0.19|N

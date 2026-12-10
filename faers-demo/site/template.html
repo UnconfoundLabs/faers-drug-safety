@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>FAERS signal triage (internal review copy)</title>
+<style>
+:root{--ink:#1d2330;--muted:#5b6475;--faint:#8a92a3;--line:#e3e6ec;--bg:#fafbfc;--card:#fff;--accent:#d9622b;
+--known:#3a6fb0;--shared:#8fb3dd;--distort:#8a6fa8;--chan:#a8743a;--ill:#6f9a7a;--weak:#c3c8d2;--out:#e8eaef}
+*{box-sizing:border-box}body{margin:0;font:15px/1.5 -apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,sans-serif;color:var(--ink);background:var(--bg)}
+main{max-width:1080px;margin:0 auto;padding:32px 20px 64px}
+h1{font-size:26px;margin:0 0 6px}h2{font-size:19px;margin:36px 0 10px}h3{font-size:15px;margin:18px 0 6px}
+.stamp{color:var(--muted);font-size:13px}.banner{background:#fff4ec;border:1px solid #f3d3bd;border-radius:8px;padding:10px 14px;margin:14px 0;font-size:14px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:18px;margin:14px 0}
+.funnel .row{display:grid;grid-template-columns:260px 1fr 60px;align-items:center;gap:10px;margin:6px 0;font-size:14px}
+.bar{height:18px;border-radius:4px;background:var(--accent)}.num{text-align:right;font-variant-numeric:tabular-nums;font-weight:600}
+.stack{display:flex;height:26px;border-radius:5px;overflow:hidden;margin:10px 0 6px}.stack div{height:100%}
+.legend{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:13px;color:var(--muted)}.legend span{display:inline-flex;align-items:center;gap:6px}
+.sw{width:11px;height:11px;border-radius:3px;display:inline-block}
+.pick{display:flex;flex-wrap:wrap;gap:6px;margin:8px 0 4px}.pick button{border:1px solid var(--line);background:#fff;border-radius:16px;padding:5px 12px;font:inherit;font-size:14px;cursor:pointer}
+.pick button.on{background:var(--ink);color:#fff;border-color:var(--ink)}
+svg text{font-size:11px;fill:var(--muted)}#tip{position:fixed;pointer-events:none;background:#1d2330;color:#fff;font-size:12px;padding:8px 10px;border-radius:6px;max-width:300px;display:none;z-index:9}
+table{width:100%;border-collapse:collapse;font-size:13.5px}th,td{text-align:left;padding:6px 8px;border-bottom:1px solid var(--line);vertical-align:top}
+th{font-weight:600;color:var(--muted);cursor:pointer;white-space:nowrap}td.n{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tag{display:inline-block;padding:1px 8px;border-radius:10px;font-size:12px;white-space:nowrap;color:#fff}
+.ctrl{display:flex;gap:12px;align-items:center;flex-wrap:wrap;font-size:14px;margin:6px 0}select{font:inherit;font-size:14px;padding:3px 6px}
+.small{font-size:13px;color:var(--muted)}ul{padding-left:20px}li{margin:4px 0}
+</style>
+</head>
+<body>
+<main>
+<h1>FAERS signal triage: 8 drugs, 799 drug–reaction pairs</h1>
+<div class="stamp">Counts from openFDA, pulled Nov 10, 2026 (openFDA last updated July 30, 2026; reports received through June 30, 2026). Re-scored Nov 24, 2026. Each drug's 100 most-reported reactions only.</div>
+<div class="banner">Internal review copy. The verdicts are a first read; only the six short-list pairs were checked line by line against their labels, and the counts include reports where the drug was only co-listed. See "What this can't tell you" at the bottom.</div>
+
+<h2>From 702 flags to a handful worth reading</h2>
+<div class="card">
+ <div class="funnel" id="funnel"></div>
+ <h3>What the 378 that pass the stricter screen turn out to be</h3>
+ <div class="stack" id="stack"></div><div class="legend" id="legend"></div>
+</div>
+
+<h2>The short list</h2>
+<div class="card"><p class="small" style="margin-top:0">The six pairs that passed the stricter screen, beat the same-condition alternatives by at least 1.5 times, and survived a first read. Each was then checked against its FDA label: two are already on the label, one is overdose by a different name, and three are too weak or explained by the illness. None is a new signal, which is what you'd expect for eight long-marketed drugs.</p>
+<table id="short"></table></div>
+
+<h2>A newer drug: tirzepatide</h2>
+<div class="card"><p class="small" style="margin-top:0">Tirzepatide (Mounjaro, 2022; Zepbound, 2023) is new enough that its label is still changing, and it already has over 180,000 reports. It is compared with the other GLP-1 drugs (semaglutide, liraglutide, dulaglutide, exenatide), so effects the whole class shares drop out and what's left is specific to tirzepatide. Counts are from openFDA (reports through June 30, 2026), top 300 reaction terms. A + means the true count was below what openFDA listed, so that figure is a floor.</p>
+ <div class="funnel" id="funnel2"></div>
+ <p class="small">Most of the 39 pairs that beat the alternatives are injection site reactions (on the label), dosing and device reports, or appetite changes, which are how the drug works. The three left were checked against the April 2026 Zepbound label. None is on it, but each looks like consumer wording: the clinical terms for the same complaints (depression, memory problems, insomnia) are reported <i>less</i> than with the other GLP-1 drugs. The lesson for the method: group similar terms before comparing.</p>
+ <table id="short2"></table></div>
+
+<h2>Back-test: a warning FDA added later</h2>
+<div class="card"><p class="small" style="margin-top:0">A method is only useful if it would have caught something before the label did. On Dec 20, 2018, FDA required fluoroquinolone antibiotics, ciprofloxacin among them, to warn about aortic aneurysm and dissection. This test replays the reports FDA had received by the end of each year before that, scores ciprofloxacin against the same alternative antibiotics, and asks when the method would first have flagged it. It scores the aortic aneurysm, dissection and rupture terms grouped together, and the single term on its own, to show what grouping buys.</p>
+ <div id="bt"></div></div>
+
+<h2>Explore one drug</h2>
+<div class="card">
+ <div class="pick" id="pick"></div>
+ <p class="small" id="comp"></p>
+ <svg id="plot" viewBox="0 0 1000 440" width="100%"></svg>
+ <div class="small">Right of the dashed line: reported at least twice as often as with all other drugs. Above the solid line: reported more than with the same-condition alternatives. Hover a dot for details.</div>
+ <div class="ctrl"><label>Show <select id="filt"><option value="strict">Passes the stricter screen</option><option value="all">All 100 reactions</option></select></label><label>Verdict <select id="vf"><option value="">Any</option></select></label></div>
+ <table id="tbl"></table>
+</div>
+
+<h2>Two labels in the original sheet to change</h2>
+<div class="card"><ul>
+<li><b>Atorvastatin, type 2 diabetes:</b> marked as a reporting artifact. Statin labels have warned of raised blood sugar since 2012, so it should read as known. Lawsuits did inflate the count.</li>
+<li><b>Isotretinoin, inflammatory bowel disease:</b> marked as a reporting artifact. It is in the label's warnings, so it should read as known, again with lawsuit-inflated counts.</li></ul></div>
+
+<h2>How it's scored</h2>
+<div class="card small">
+<ul>
+<li><b>Old rule:</b> reporting odds ratio with its lower 95% bound above 1. With FAERS-sized counts almost everything passes (702 of 799).</li>
+<li><b>Stricter screen:</b> PRR at least 2, chi-square at least 4 and at least 3 reports (Evans et al., 2001), plus a Bayesian information component whose lower bound is above 0 (IC025, Norén et al., 2006). Both rules agree on every pair here.</li>
+<li><b>Same-condition comparison:</b> the drug's reports against reports naming a drug for the same condition (not the drug itself). It answers a different question, "more than the alternatives?", so both scores are always shown. A known reaction that the alternatives share now reads as shared, instead of disappearing.</li>
+<li><b>Verdicts:</b> known (on the label or the sheet's own tag), shared with alternatives, illness or indication, likely distortion (report-handling terms, co-listed drugs, mandatory lab monitoring), channeling (sicker patients get the drug), weak (under 1.5 times the alternatives), and worth a look.</li>
+</ul></div>
+
+<h2>What this can't tell you</h2>
+<div class="card small"><ul>
+<li>Counts include every report naming the drug in any role, not only as the suspect. The kidney clusters for the antibiotics are the clearest case; a suspect-only re-pull tests them.</li>
+<li>No de-duplication of follow-up reports, and only the 100 most-reported reactions per drug, so rare reactions never appear.</li>
+<li>The comparison pools need per-reaction fixes: metformin's includes an SGLT2 drug (ketoacidosis) and GLP-1/DPP-4 drugs (pancreatitis); isotretinoin's are mostly creams, so its ratios run very high.</li>
+<li>Disproportionality shows reporting patterns, not risk. Nothing here is a rate or proof of cause.</li></ul></div>
+</main>
+<div id="tip"></div>
+<script>
+/*__DATA__*/
+const R=ROWS.map(a=>Object.fromEntries(KEYS.map((k,i)=>[k,a[i]])));
+const R0=R.filter(r=>r.set!=="newer"),RN=R.filter(r=>r.set==="newer");
+const COL={"Worth a look":"var(--accent)","Not yet read":"#e89a6f","Known":"var(--known)","Shared with alternatives":"var(--shared)","Likely distortion":"var(--distort)","Channeling":"var(--chan)","Illness or indication":"var(--ill)","Weak":"var(--weak)","Screened out":"var(--out)"};
+const ORDER=Object.keys(COL);const DRUGS=[...new Set(R.map(r=>r.drug))];
+const POOL={Atorvastatin:"ezetimibe, fenofibrate, gemfibrozil, colesevelam",Metformin:"glipizide, glimepiride, sitagliptin, pioglitazone, empagliflozin, liraglutide",Warfarin:"apixaban, rivaroxaban, dabigatran",Lisinopril:"amlodipine, losartan, metoprolol, hydrochlorothiazide",Ciprofloxacin:"amoxicillin, azithromycin, doxycycline, cephalexin",Clozapine:"olanzapine, quetiapine, risperidone, aripiprazole",Amoxicillin:"azithromycin, doxycycline, cephalexin, ciprofloxacin",Isotretinoin:"minocycline, doxycycline, adapalene, tretinoin",Tirzepatide:"semaglutide, liraglutide, dulaglutide, exenatide"};
+const f=(x,d=2)=>(+x).toFixed(d), esc=s=>String(s).replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]));
+const tag=v=>`<span class="tag" style="background:${COL[v]};${v==="Weak"||v==="Screened out"||v==="Shared with alternatives"?"color:#1d2330":""}">${v}</span>`;
+// funnel
+function funnel(id,X){const nAll=X.length,nOld=X.filter(r=>r.old_flag==1).length,nS=X.filter(r=>r.strict==1).length,nSC=X.filter(r=>r.strict==1&&r.comp_flag==1).length,nShort=X.filter(r=>r.label_checked==1).length,nNew=X.filter(r=>["Worth a look","Not yet read"].includes(r.verdict)).length;
+document.getElementById(id).innerHTML=[["All pairs",nAll],["Flagged by the old rule",nOld],["Pass the stricter screen",nS],["…and beat the alternatives",nSC],["Left after a first read",nShort],["Still unexplained after a label check",nNew]].map(([l,n])=>`<div class="row"><div>${l}</div><div><div class="bar" style="width:${Math.max(1,100*n/nAll)}%"></div></div><div class="num">${n}</div></div>`).join("");}
+funnel("funnel",R0);funnel("funnel2",RN);
+(function(){const el=document.getElementById("bt");
+if(!BT){el.innerHTML='<p class="small"><b>Not run yet.</b> Reliable pre-2018 counts need FDA\'s quarterly files, which this page can\'t download. Run <code>backtest.py</code> on a Mac and the year-by-year results fill in here.</p>';return;}
+const terms=[...new Set(BT.map(r=>r.terms))];
+el.innerHTML=terms.map(t=>{const X=BT.filter(r=>r.terms===t),first=X.find(r=>r.strict==1&&r.comp_flag==1);
+return `<p class="small"><b>${esc(t)}:</b> ${first?"first flagged with reports through "+esc(first.through)+", before the Dec 2018 label change.":"not flagged before the Dec 2018 label change."}</p><table><tr><th>Reports through</th><th>Reports</th><th>PRR</th><th>IC025</th><th>vs alternatives</th><th>Flagged</th></tr>${X.map(r=>`<tr><td>${esc(r.through)}</td><td>${esc(r.reports)}</td><td>${esc(r.prr)}</td><td>${esc(r.ic025)}</td><td>${r.comp_ror===""?"–":esc(r.comp_ror)+" ("+esc(r.comp_lo)+"–"+esc(r.comp_hi)+")"}</td><td>${r.strict==1&&r.comp_flag==1?"Yes":""}</td></tr>`).join("")}</table>`;}).join("");})();
+const st=R0.filter(r=>r.strict==1),cnt={};st.forEach(r=>cnt[r.verdict]=(cnt[r.verdict]||0)+1);
+const ord=ORDER.filter(v=>cnt[v]);
+document.getElementById("stack").innerHTML=ord.map(v=>`<div title="${v}: ${cnt[v]}" style="width:${100*cnt[v]/st.length}%;background:${COL[v]}"></div>`).join("");
+document.getElementById("legend").innerHTML=ord.map(v=>`<span><i class="sw" style="background:${COL[v]}"></i>${v} ${cnt[v]}</span>`).join("");
+// short list
+function shortTable(id,X){const sh=X.filter(r=>r.label_checked==1).sort((a,b)=>b.comp_ror-a.comp_ror);
+document.getElementById(id).innerHTML="<tr><th>Drug</th><th>Reaction</th><th>Reports</th><th>vs all drugs (PRR)</th><th>vs alternatives</th><th>After the label check</th></tr>"+sh.map(r=>`<tr><td>${r.drug}</td><td>${esc(r.event)}</td><td class="n">${(+r.reports).toLocaleString()}</td><td class="n">${f(r.prr)}${r.bound.includes("E")?"+":""}</td><td class="n">${f(r.comp_ror)}${r.bound.includes("c")?"+":""} (${f(r.comp_lo)}–${f(r.comp_hi)})</td><td><b>${esc(r.verdict)}.</b> ${esc(r.why)} <span class="small">Source: ${esc(r.label_source)}</span></td></tr>`).join("");}
+shortTable("short",R0);shortTable("short2",RN);
+// explorer
+let cur=DRUGS[0],sortK="prr",sortD=-1;
+const vf=document.getElementById("vf");ORDER.forEach(v=>vf.insertAdjacentHTML("beforeend",`<option>${v}</option>`));
+function pick(){document.getElementById("pick").innerHTML=DRUGS.map(d=>`<button class="${d===cur?"on":""}" data-d="${d}">${d}</button>`).join("");
+ document.querySelectorAll("#pick button").forEach(b=>b.onclick=()=>{cur=b.dataset.d;draw()});}
+const tip=document.getElementById("tip");
+function plot(rs){const W=1000,H=440,m={l:60,r:20,t:14,b:40},lx=v=>Math.log10(v),
+ xs=rs.map(r=>+r.prr),ys=rs.map(r=>+r.comp_ror),x0=lx(Math.min(.2,...xs)),x1=lx(Math.max(10,...xs))+.05,y0=lx(Math.min(.2,...ys)),y1=lx(Math.max(10,...ys))+.05,
+ X=v=>m.l+(lx(v)-x0)/(x1-x0)*(W-m.l-m.r),Y=v=>H-m.b-(lx(v)-y0)/(y1-y0)*(H-m.t-m.b);
+ const ticks=[.1,.2,.5,1,2,5,10,20,50,100,200,500,1000,2000,5000];let s="";
+ ticks.filter(t=>lx(t)>=x0&&lx(t)<=x1).forEach(t=>s+=`<line x1="${X(t)}" x2="${X(t)}" y1="${m.t}" y2="${H-m.b}" stroke="#eef0f3"/><text x="${X(t)}" y="${H-m.b+15}" text-anchor="middle">${t}</text>`);
+ ticks.filter(t=>lx(t)>=y0&&lx(t)<=y1).forEach(t=>s+=`<line x1="${m.l}" x2="${W-m.r}" y1="${Y(t)}" y2="${Y(t)}" stroke="#eef0f3"/><text x="${m.l-6}" y="${Y(t)+4}" text-anchor="end">${t}</text>`);
+ s+=`<line x1="${X(2)}" x2="${X(2)}" y1="${m.t}" y2="${H-m.b}" stroke="#9aa1ae" stroke-dasharray="4 4"/><line x1="${m.l}" x2="${W-m.r}" y1="${Y(1)}" y2="${Y(1)}" stroke="#9aa1ae"/>`;
+ s+=`<text x="${(W+m.l)/2}" y="${H-6}" text-anchor="middle">Reported this many times as often as with all other drugs (PRR, log scale)</text><text transform="translate(14 ${(H-m.b)/2}) rotate(-90)" text-anchor="middle">vs same-condition alternatives (log)</text>`;
+ const dr=[...rs].sort((a,b)=>ORDER.indexOf(b.verdict)-ORDER.indexOf(a.verdict));
+ dr.forEach((r,i)=>s+=`<circle data-i="${R.indexOf(r)}" cx="${X(+r.prr)}" cy="${Y(+r.comp_ror)}" r="${3+Math.sqrt(r.reports)/18}" fill="${COL[r.verdict]}" fill-opacity=".85" stroke="#fff" stroke-width="1"/>`);
+ const svg=document.getElementById("plot");svg.innerHTML=s;
+ svg.querySelectorAll("circle").forEach(c=>{c.onmousemove=e=>{const r=R[c.dataset.i];tip.style.display="block";tip.style.left=(e.clientX+14)+"px";tip.style.top=(e.clientY+14)+"px";
+  tip.innerHTML=`<b>${esc(r.event)}</b><br>${(+r.reports).toLocaleString()} reports · PRR ${f(r.prr)} · vs alternatives ${f(r.comp_ror)}<br><i>${r.verdict}</i>${r.verdict!=="Screened out"?": "+esc(r.why):""}`};c.onmouseleave=()=>tip.style.display="none";});}
+function table(rs){const H=[["event","Reaction"],["reports","Reports"],["prr","PRR"],["ic025","IC025"],["comp_ror","vs alternatives"],["verdict","Verdict"]];
+ rs=[...rs].sort((a,b)=>{const x=a[sortK],y=b[sortK];return (isNaN(+x)?String(x).localeCompare(y):(+x)-(+y))*sortD});
+ document.getElementById("tbl").innerHTML="<tr>"+H.map(([k,l])=>`<th data-k="${k}">${l}${k===sortK?(sortD>0?" ▲":" ▼"):""}</th>`).join("")+"<th>Why</th></tr>"+rs.map(r=>`<tr><td>${esc(r.event)}</td><td class="n">${(+r.reports).toLocaleString()}</td><td class="n">${f(r.prr)}</td><td class="n">${f(r.ic025)}</td><td class="n">${f(r.comp_ror)} (${f(r.comp_lo)}–${f(r.comp_hi)})</td><td>${tag(r.verdict)}</td><td class="small">${r.verdict==="Screened out"?"":esc(r.why)}</td></tr>`).join("");
+ document.querySelectorAll("#tbl th[data-k]").forEach(th=>th.onclick=()=>{const k=th.dataset.k;sortD=k===sortK?-sortD:-1;sortK=k;draw()});}
+function draw(){pick();const all=R.filter(r=>r.drug===cur),d=all[0];
+ document.getElementById("comp").textContent=`${cur}: ${(+d.drug_reports).toLocaleString()} reports. Alternatives: ${POOL[cur]} (${(+d.comp_total).toLocaleString()} reports).`;
+ plot(all);let rs=document.getElementById("filt").value==="strict"?all.filter(r=>r.strict==1):all;if(vf.value)rs=rs.filter(r=>r.verdict===vf.value);table(rs);}
+document.getElementById("filt").onchange=draw;vf.onchange=draw;draw();
+</script>
+</body>
+</html>
