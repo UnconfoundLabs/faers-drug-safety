@@ -1,0 +1,42 @@
+
+CLONIDINE: 544 reports with it as a suspect drug; ADHD-indication 4 (1%)
+    Product used for unknown indication 255
+    Eczema 68
+    Hypertension 65
+    MISSING 56
+    Rheumatoid arthritis 15
+    Autism spectrum disorder 9
+    Blood pressure measurement 6
+    Dystonia 6
+
+METHAMPHETAMINE: 559 reports with it as a suspect drug; ADHD-indication 1 (0%)
+    Product used for unknown indication 490
+    Drug abuse 42
+    MISSING 21
+    Foetal exposure during pregnancy 2
+    Anxiolytic therapy 1
+    Drug use disorder 1
+    Suicide attempt 1
+    Attention deficit hyperactivity disorder 1
+
+GUANFACINE: 148 reports with it as a suspect drug; ADHD-indication 49 (33%)
+    Attention deficit hyperactivity disorder 49
+    Product used for unknown indication 43
+    MISSING 23
+    Autism spectrum disorder 6
+    Intermittent explosive disorder 3
+    Tic 3
+    Adjustment disorder 2
+    Brain fog 2
+locked-in syndrome 8 {'AMPHETAMINE': 4, 'AMPHETAMINE SULFATE': 2, 'AMPHETAMINE ASPARTATE\\AMPHETAMINE SULFATE\\DEXTROAMPHETAMINE SACCHARATE\\DEXTROAMPHETAMINE SULFATE': 2}
+withdrawal hypertension 8 {'CLONIDINE': 8, 'CLONIDINE HYDROCHLORIDE': 1}
+brain stem haemorrhage 8 {'AMPHETAMINE': 4, 'AMPHETAMINE SULFATE': 2, 'AMPHETAMINE ASPARTATE\\AMPHETAMINE SULFATE\\DEXTROAMPHETAMINE SACCHARATE\\DEXTROAMPHETAMINE SULFATE': 2}
+congenital syphilis 5 {'AMPHETAMINE ASPARTATE\\AMPHETAMINE SULFATE\\DEXTROAMPHETAMINE SACCHARATE\\DEXTROAMPHETAMINE SULFATE': 1, 'METHAMPHETAMINE HYDROCHLORIDE': 1, 'METHAMPHETAMINE': 4}
+amphetamines positive 5 {'METHAMPHETAMINE': 1, 'AMPHETAMINE': 1, 'LISDEXAMFETAMINE DIMESYLATE': 3}
+
+valve reports 61
+ senders [('MYLANLABS', 23), ('STRIDES ARCOLAB LIMITED', 22), ('TEVA', 9), ('AUROBINDO', 5), ('SUN PHARMACEUTICAL INDUSTRIES LTD', 2)]
+ lit refs [('Ayme-Dietrich E, Kaguelidou F, Bertschy G, Chouchana L. Use ', 32), ('Ayme-Dietrich E, Kaguelidou F, Bertschy G, Chouchana L.. Use', 25), ('none', 4)]
+ distinct sex/age combos 22  reports with age 59
+ top combos [(('2', '7', '801'), 6), (('2', '43', '801'), 5), (('2', '33', '801'), 5), (('2', '18', '801'), 4), (('1', '6', '801'), 4), (('1', '23', '801'), 3), (('1', '55', '801'), 3), (('1', '57', '801'), 3)]
+ dup flags Counter({'1': 32, None: 29})
